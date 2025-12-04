@@ -1,5 +1,5 @@
 {
-  "name": "bmad-mcp",
+  "name": "@iflow-mcp/bmad-mcp-server",
   "version": "0.1.0",
   "description": "BMAD (Business-Minded Agile Development) MCP Server - Complete agile workflow orchestrator",
   "type": "module",
